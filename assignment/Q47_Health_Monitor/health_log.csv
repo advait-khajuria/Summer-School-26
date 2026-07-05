@@ -1,0 +1,6 @@
+Time,HeartRate,SpO2,Status
+00:00,72,98,Normal
+00:02,74,99,Normal
+00:04,48,92,Alert
+00:06,76,98,Normal
+00:08,125,93,Alert
