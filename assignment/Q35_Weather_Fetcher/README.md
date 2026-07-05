@@ -21,7 +21,7 @@ This project fetches real-time weather data from the OpenWeatherMap API and comp
 
 ## Files
 
-- Question35_Weather_Fetcher.ino
+- Q35_Weather_Fetcher.ino
 - config.h
 - README.md
 - .gitignore
